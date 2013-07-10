@@ -1,1 +1,1 @@
-Welcome to the bashblog wiki!
+Feel free to create wiki pages to contribute documentation and link them here. Please keep this main page as clean as possible, that's the philosophy of bashblog!
