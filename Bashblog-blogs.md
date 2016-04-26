@@ -1,4 +1,4 @@
-Blogs that use bashblog
+Blogs that run bashblog:
 
 - [Carlos Fenollosa](http://cfenollosa.com)
 
