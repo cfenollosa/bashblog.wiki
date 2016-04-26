@@ -1,7 +1,7 @@
 Bashblog stores the blog post date in two places:
 
 - file timestamps 
-- an HTML comment inside the blogpost (new as of 2.7, as per #96)
+- an HTML comment inside the blogpost (new as of 2.7, as per [#96](/cfenollosa/bashblog/issues/96))
 
 On `rebuild`, the system tries to sync both, in case the file timestamp was messed with by an external utility. If the HTML comment is not present, as it is the case for old blogposts, `rebuild` will create the HTML comment based on the file timestamp. 
 
