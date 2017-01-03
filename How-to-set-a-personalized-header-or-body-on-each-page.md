@@ -17,3 +17,16 @@ Bashblog will append the `<title>` and `</head>` automatically, don't include th
 3. Add any custom items, like `<meta>` tags and such
 4. Point your `.config` file to this new header, by adding the line `header_file=".header.template"`
 5. Run `bb.sh rebuild` if necessary
+
+
+## How to add custom html content on each page
+
+The process is similar to the above, but you need to point the `body_begin_file` of your configuration, instead of header_file. 
+
+For example, create a `.body.template` file with some content: `<p>This will be displayed on each page</p>`
+
+Then, add to your `.config` file:
+
+`body_begin_file=".body.template"`
+
+Upon rebuild, all pages will display the message at the beginning.
