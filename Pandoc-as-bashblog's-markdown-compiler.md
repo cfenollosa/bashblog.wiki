@@ -38,6 +38,8 @@ $body$
 if saving it to the site's root directory doesn't work, try to find the default templates directory of pandoc on your system by `pandoc -D .` and create a new template `modified.html5` with the above code there.
 
 
+There're many useful features of pandoc markdown, few of them are as follows:
 ```
 --bibliography=mylib.bib --csl=ieee.csl --no-highlight --mathjax --metadata=link-citations:true
 ```
+for more checkout the [Official Manual](https://pandoc.org/MANUAL.html)
