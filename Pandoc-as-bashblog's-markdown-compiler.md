@@ -6,7 +6,7 @@ The minimum working `Markdown` file is:
 ```
 #!/usr/bin/env sh
 
-/usr/bin/pandoc -o - --quiet --from=markdown --to=html5" "$@"
+/usr/bin/pandoc -o - --quiet --from=markdown --to=html5 "$@"
 ```
 
 but if you want TOC generation, things get pretty complicated. The issue is in the pandoc's internal definition of the switch `-s`. the issue is explained in [issue#180](https://github.com/cfenollosa/bashblog/issues/180). but here's the script:
