@@ -12,3 +12,13 @@ It is recommended that you run `bb.sh rebuild` upon updating to 2.7 to keep your
 ### Why file timestamps?
 
 Bashblog uses file timestamps to sort blog posts in numerous places in the code. For example, to list posts, create the index page, etc. This is a key feature to avoid processing 100s of files in disk just to get a post date. Please don't mess with this system. The new feature added in 2.7 is aimed at recovering from the data loss produced by accidental file timestamp tampering by other utilities, not as a means to keep two parallel systems.
+
+
+### How to manually adjust the date of a published post? How to create a new post with a specific date?
+
+This can be done manually, but please be careful, as this messes with bashblog's internal data. Always make a backup first.
+
+1. Use an existing post. If you want to create a new post and give it a date in the pase, you will need to create it first with the current date: `bb.sh post`
+2. Manually edit the .html file, and delete the line `<!-- bashblog_timestamp: #202610161044.40# -->` (your timestamp will be different, just delete the whole line)
+3. Change the file dates for the .html file (and the .md file too, if you wrote using Markdown). For example: `touch -d "2020-01-02 03:45" post-title.md post-title.html`
+4. `bb.sh rebuild` will regenerate the `bashblog_timestamp` comment and place the post on its right position along the whole archive timeline: front page, RSS, post list, tags, etc.
