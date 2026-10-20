@@ -21,4 +21,4 @@ This can be done manually, but please be careful, as this messes with bashblog's
 1. Use an existing post. If you want to create a new post and give it a date in the pase, you will need to create it first with the current date: `bb.sh post`
 2. Manually edit the .html file, and delete the line `<!-- bashblog_timestamp: #202610161044.40# -->` (your timestamp will be different, just delete the whole line)
 3. Change the file dates for the .html file (and the .md file too, if you wrote using Markdown). For example: `touch -d "2020-01-02 03:45" post-title.md post-title.html`
-4. `bb.sh rebuild` will regenerate the `bashblog_timestamp` comment and place the post on its right position along the whole archive timeline: front page, RSS, post list, tags, etc.
+4. Run `bb.sh rebuild`. It will regenerate the `bashblog_timestamp` comment on the .html file, and place the post on its right position along the whole blog timeline: front page, RSS, post list, tags, etc.
