@@ -1,20 +1,25 @@
+The technical part of setting up an email server is easy! The hard part is deliverability.
+
 Email is supposed to be a decentralized service, but [most big email providers block small providers](https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html)
 
 I do not necessarily recommend to set up your own email server for `bbmail.sh` but, if you do, here are some tips which worked for me (Debian VPS with exim)
 
-Examples use `example.com` and the documentation IP `203.0.113.10`. Replace them with yours.
+**This is not a tutorial on how to set up an email server on Linux**. You are supposed to have the mailserver already running. If you don't yet, please follow some of the thousands of tutorials that are available online.
 
-## Before you start
+_(Examples use `example.com` and the documentation IP `203.0.113.10`. Replace them with yours.)_
 
-**Check that you can send on port 25.** Most providers block it by default to prevent spam. Open a shell on your VPS and run:
+## VERY IMPORTANT, before you start:
+
+**⚠️⚠️ 1. Check whether your IP is blacklisted before investing any time in your setup.** VPS IPs get recycled, and yours may come with a bad history. MXToolbox and the like will tell you in a second. If it's listed, ABANDON THE IP. You can send removal requests but they WILL get ignored. Blacklists are a racket. I suffered them for decades. But that is the world that we live in. Just ask your provider to give you a new IP, or switch providers. I know this sucks. I had to switch providers due to this issue.
+
+
+**2. Check that you can send on port 25.** Most providers block it by default to prevent spam. Open a shell on your VPS and run:
 
     nc -vz alt1.gmail-smtp-in.l.google.com 25
 
 If it times out, open a ticket. Providers usually unblock it if you explain what it's for and your DNS is already set up.
 
-**⚠️⚠️ Check whether your IP is blacklisted before investing any time in your setup.** VPS IPs get recycled, and yours may come with a bad history. MXToolbox and the like will tell you in a second. If it's listed, ABANDON THE IP. You can send removal requests but they WILL get ignored. Blacklists are a racket. I suffered them for decades. But that is the world that we live in. Just ask your provider to give you a new IP, or switch providers. I know this sucks. I had to switch providers due to this issue.
-
-**Warm up your IP before you burn it.** Reputation is lost in hours and earned back in weeks. Don't send anything real until everything is in place.
+**3. Have patience.** Don't send anything real until everything is in place. Warm up your IP before you burn it.
 
 ## Use a subdomain
 
