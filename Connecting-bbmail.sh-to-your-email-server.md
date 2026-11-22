@@ -11,7 +11,7 @@ Installation
  
 Every mail server does this differently, but the recipe is always the same.
 Mail to `mail_from` must be piped to `bbmail.sh receive subscribe`, and mail to
-`mail_unsubscribe` to `bbmail.sh receive unsubscribe`. Bounces go to a human.
+`mail_unsubscribe` to `bbmail.sh receive unsubscribe`. Bounces go to a human (or postmaster@)
  
 Whatever you use, check these:
  
