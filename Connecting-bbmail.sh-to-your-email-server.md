@@ -4,8 +4,7 @@ Installation
 1. Copy `bbmail.sh` to your blog directory, next to `bb.sh`
 2. Set the `mail_*` variables on `.config`
 3. Run `./bbmail.sh list` once. It creates `.bbmail/`
-4. Make sure your server can send mail that reaches inboxes: SPF, DKIM, DMARC, reverse DNS.
-   That's a topic of its own
+4. Make sure [your server can send mail that reaches inboxes](https://github.com/cfenollosa/bashblog/wiki/How-to-set-up-your-own-email-server-and-have-emails-arrive-to-their-destination): SPF, DKIM, DMARC, reverse DNS.
 5. Connect the incoming mail to bbmail, as described below
 6. Send a post to yourself: `./bbmail.sh send post.html you@example.com`
 ### Connecting your mail server
