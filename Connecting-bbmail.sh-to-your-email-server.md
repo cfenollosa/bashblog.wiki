@@ -42,7 +42,7 @@ And after `begin transports`, or on `/etc/exim4/conf.d/transport/30_bbmail`:
     bbmail_pipe:
       driver = pipe
       command = /var/www/example.com/blog/bbmail.sh receive \
-                ${if eq{$local_part}{blog}{subscribe}{unsubscribe}}
+                "${if eq{$local_part}{blog}{subscribe}{unsubscribe}}"
       user = me
  
 Change the domain, the local parts, the path and the user to yours. Then:
