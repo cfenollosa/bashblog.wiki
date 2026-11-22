@@ -139,10 +139,11 @@ Email providers check for these signals:
 - **Send real mail.** A subject saying "test" with one line of text is exactly what gets filtered the most.
 - **Low, steady volume** during the first weeks, to people who will open it.
 
-## If you're running a mailing list
+## Extra tips for running mailing lists
 
 - **Always double opt-in.** The sender of a mail is trivial to forge, and you don't want to mail people who didn't ask for it.
 - **Bounces to a different address.** The sender the reader sees (`From`) and the envelope sender (`Return-Path`) can differ. If bounces reach your subscription address, you'll treat them as new requests.
 - **Don't answer robots.** Ignore mail with `Auto-Submitted`, `Precedence: bulk` or an empty sender, and limit how many automatic replies you send per day. Otherwise you'll end up mailing the victims of forged senders (*backscatter*), and that burns your IP as well.
 - **A `List-Unsubscribe` header.** Mail clients show it as an unsubscribe button. Below 5,000 mails a day, a `mailto:` is enough.
-- **Let people subscribe by writing to you.** Once a reader has sent a mail to your address, their provider will trust the replies that come from it.
+- **Have people subscribe by writing to the mailing list address.** Once a reader has sent a mail to your address, their provider will trust the replies that come from it.
+- **Always let people unsubscribe without friction**. People subscribe and forget, then get angry because you emailed them. Do not risk users reporting you for spam, because you will lose the fight. Make unsubscribe easier than reporting as spam! Let subscribers reply to an address that a human will read (you) and manually delete them if necessary.
