@@ -16,7 +16,7 @@ Mail to `mail_from` must be piped to `bbmail.sh receive subscribe`, and mail to
 Whatever you use, check these:
  
 - **Run it as the owner of the blog directory.** Otherwise it can't read `.bbmail/`.
-  This is the tricky part: on most systems, pipes on `/etc/aliases` run as some
+  Be careful! On most systems, pipes on `/etc/aliases` run as some
   unprivileged mail user
 - **Call it with its full path**, and don't symlink it. bbmail moves to its own directory
   to find `.config`
