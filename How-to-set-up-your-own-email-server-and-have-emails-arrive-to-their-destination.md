@@ -10,7 +10,9 @@ _(Examples use `example.com` and the documentation IP `203.0.113.10`. Replace th
 
 ## VERY IMPORTANT, before you start:
 
-**⚠️⚠️ 1. Check whether your IP is blacklisted before investing any time in your setup.** VPS IPs get recycled, and yours may come with a bad history. MXToolbox and the like will tell you in a second. If it's listed, ABANDON THE IP. You can send removal requests but they WILL get ignored. Blacklists are a racket. I suffered them for decades. But that is the world that we live in. Just ask your provider to give you a new IP, or switch providers. I know this sucks. I had to switch providers due to this issue.
+**⚠️⚠️ 1. Check whether your IP is blacklisted before investing any time in your setup.** VPS IPs get recycled, and yours may come with a bad history. [MXToolbox](https://mxtoolbox.com/blacklists.aspx) and the like will tell you in a second. 
+
+If your IP appears on any blacklist, any! ABANDON THE IP. Do not believe for a moment that "it's just *one* blacklist, or it's just a *warning*, not a full block. Blacklists are a racket. I suffered them for decades. You can send removal requests but they WILL get ignored. The IP is already lost. That is the world that we live in. Just ask your provider to give you a new IP, or switch providers. I know this sucks. I had to switch providers due to this issue. I cannot stress this enough. ABANDON BLACKLISTED IPs!
 
 
 **2. Check that you can send on port 25.** Most providers block it by default to prevent spam. Open a shell on your VPS and run:
